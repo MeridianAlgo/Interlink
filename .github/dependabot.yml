@@ -1,0 +1,31 @@
+# Monthly, grouped updates: at most one pull request per ecosystem. Security updates still come at any time.
+version: 2
+updates:
+  - package-ecosystem: cargo
+    directory: "/"
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 1
+    groups:
+      all:
+        patterns: ["*"]
+  - package-ecosystem: npm
+    directories: ["/sdk", "/contracts/solana/interlink-hub"]
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 1
+    groups:
+      all:
+        patterns: ["*"]
+  - package-ecosystem: docker
+    directory: "/"
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 1
+    groups:
+      all:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: monthly }
+    open-pull-requests-limit: 1
+    groups:
+      all:
+        patterns: ["*"]
